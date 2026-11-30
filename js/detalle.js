@@ -24,7 +24,12 @@ if (!producto) {
             <div class="producto-info">
                 <span class="tarjeta-icono-inline">${producto.icono}</span>
                 <h3>${producto.nombre}</h3>
-                <p class="tarjeta-precio">${producto.precio}</p>
+                <div class="precio-oferta precio-oferta-detalle">
+                    <s>${formatoPrecio(producto)}</s>
+                    <strong>${formatoPrecio(producto, precioConDescuento(producto))}</strong>
+                </div>
+                <span class="etiqueta-descuento">🎄 -10% con NAVIDAD10</span>
+                <p class="cuotas-info">💳 6 cuotas de ${formatoPrecio(producto, Math.round(precioConDescuento(producto) / 6))} sin intereses</p>
                 <p>${producto.descripcion}</p>
                 <a href="contacto.html" class="boton">Consultar</a>
             </div>

@@ -104,6 +104,16 @@ const productos = [
     }
 ];
 
+const descuentoNavidad = 0.10;
+
+function precioConDescuento(producto) {
+    return Math.round(producto.precioNumerico * (1 - descuentoNavidad));
+}
+
+function formatoPrecio(producto, precio = producto.precioNumerico) {
+    return `S/ ${precio.toLocaleString("en-US")}`;
+}
+
 // Accesorios que se muestran junto a los iPhones en el catálogo.
 const accesorios = [
     { id: "audifonos-inalambricos", nombre: "Audífonos inalámbricos", precio: "S/ 89.00", precioNumerico: 89, icono: "🎧", descripcion: "Audífonos inalámbricos para disfrutar tu música." },

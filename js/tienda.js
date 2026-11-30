@@ -87,7 +87,8 @@ function mostrarCarrito() {
     carrito.forEach(item => {
         const producto = inventario.find(actual => actual.id === item.id);
         if (!producto) return;
-        const subtotal = producto.precioNumerico * item.cantidad;
+        const precioUnidad = producto.especificaciones ? precioConDescuento(producto) : producto.precioNumerico;
+        const subtotal = precioUnidad * item.cantidad;
         total += subtotal;
 
         const fila = document.createElement("article");
@@ -98,7 +99,7 @@ function mostrarCarrito() {
         const nombre = document.createElement("h3");
         nombre.textContent = producto.nombre;
         const precio = document.createElement("p");
-        precio.textContent = `${formatoDinero(producto.precioNumerico)} c/u · Subtotal: ${formatoDinero(subtotal)}`;
+        precio.textContent = `${formatoDinero(precioUnidad)} c/u${producto.especificaciones ? " (10% descuento NAVIDAD10)" : ""} · Subtotal: ${formatoDinero(subtotal)}`;
         informacion.append(nombre, precio);
 
         const controles = document.createElement("div");

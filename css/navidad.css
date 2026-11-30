@@ -1,0 +1,75 @@
+/* Tema temporal de Navidad para MegaCel */
+:root {
+    --navidad-pino: #155b43;
+    --navidad-pino-oscuro: #104735;
+    --navidad-rojo: #a52b3b;
+    --navidad-dorado: #d7a743;
+}
+
+.barra-promo {
+    position: relative;
+    background: linear-gradient(90deg, #a51d2d, #c32738 52%, #a51d2d);
+}
+
+.barra-promo::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 4px;
+    background: repeating-linear-gradient(90deg, #f7f2e7 0 18px, #287349 18px 36px, #c32738 36px 54px);
+    content: "";
+}
+
+.barra-promo p { letter-spacing: .01em; }
+.barra-promo strong { color: #fff3c7; }
+.logo-acento { color: #e5bd63; }
+.menu li a:hover { color: #f0cf7b; }
+
+.hero {
+    background:
+        radial-gradient(circle at 3% 9%, rgba(215,167,67,.13), transparent 20%),
+        radial-gradient(ellipse at 82% 48%, #e4f2e9 0, #f0f6f0 31%, #fbf8f2 75%);
+}
+
+.hero-etiqueta { color: var(--navidad-rojo); }
+.hero .boton, .promo-accesorios > .boton { background: var(--navidad-pino); box-shadow: 0 8px 20px rgba(21,91,67,.18); }
+.hero .boton:hover, .promo-accesorios > .boton:hover { background: var(--navidad-pino-oscuro); }
+.hero-sello { border-color: rgba(215,167,67,.45); }
+.hero-cupon { color: var(--navidad-rojo); }
+
+.home-confianza article { border-top: 3px solid #d8e9df; }
+.home-confianza article:nth-child(2n) { border-top-color: #efd9dc; }
+.catalogo-grid .tarjeta { border-color: #e9e6df; }
+.catalogo-grid .tarjeta-precio { color: var(--navidad-rojo); }
+.beneficio-card { border-color: #e8e8df; }
+.beneficio-card:nth-child(odd) { background: linear-gradient(155deg, #fff 68%, #f1f7f2); }
+.beneficio-card:nth-child(even) { background: linear-gradient(155deg, #fff 68%, #fbf2f2); }
+
+.promo-accesorios {
+    border: 1px solid #e8dfce;
+    background: linear-gradient(110deg, #f4f8f2 0%, #fbf7ef 58%, #f8eeee 100%);
+}
+
+.promo-accesorios-iconos span:nth-child(2) { border-color: #f5e6e7; }
+.promo-accesorios-iconos span:nth-child(3) { border-color: #e4efe6; }
+
+.product-card .tarjeta-precio { color: var(--navidad-rojo); }
+.acciones-producto .boton:not(.boton-secundario) { background: var(--navidad-pino); }
+.acciones-producto .boton:not(.boton-secundario):hover { background: var(--navidad-pino-oscuro); }
+
+.cart-badge { background: var(--navidad-rojo); }
+.carrito-total strong { color: var(--navidad-pino); }
+
+.precio-oferta { display: flex; flex-direction: column; align-items: center; margin: 3px 0 5px; line-height: 1.2; }
+.precio-oferta s { color: #8b8b90; font-size: 14px; }
+.precio-oferta strong { color: var(--navidad-rojo); font-size: 27px; font-weight: 700; }
+.etiqueta-descuento { display: inline-block; align-self: center; margin: 4px auto 5px; padding: 3px 12px; border-radius: 999px; background: #b92234; color: #fff; font-size: 11px; font-weight: 700; }
+.cuotas-info { margin: 2px 0 10px; color: #26834d; font-size: 13px; font-weight: 700; }
+.precio-oferta-detalle { align-items: flex-start; margin: 6px 0; }
+.precio-oferta-detalle strong { font-size: 32px; }
+.producto-info .etiqueta-descuento { margin-left: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+    .hero { animation: none !important; }
+}

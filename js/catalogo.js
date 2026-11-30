@@ -15,11 +15,19 @@ function crearTarjeta(producto, esAccesorio = false) {
         const botonDetalle = esAccesorio
             ? ""
             : `<a href="detalle.html?modelo=${encodeURIComponent(producto.id)}" class="boton boton-secundario">Ver detalles</a>`;
+        const bloquePrecio = esAccesorio
+            ? `<p class="tarjeta-precio">${producto.precio}</p>`
+            : `<div class="precio-oferta">
+                    <s>${formatoPrecio(producto)}</s>
+                    <strong>${formatoPrecio(producto, precioConDescuento(producto))}</strong>
+               </div>
+               <span class="etiqueta-descuento">🎄 -10% con NAVIDAD10</span>
+               <p class="cuotas-info">💳 6 cuotas de ${formatoPrecio(producto, Math.round(precioConDescuento(producto) / 6))} sin intereses</p>`;
         card.innerHTML = `
             <span class="tarjeta-icono">${producto.icono}</span>
             ${visual}
             <h3 class="product-name">${producto.nombre}</h3>
-            <p class="tarjeta-precio">${producto.precio}</p>
+            ${bloquePrecio}
             <p class="descripcion-tarjeta">${producto.descripcion}</p>
             <div class="acciones-producto">
                 ${botonDetalle}
