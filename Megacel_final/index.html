@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MegaCel, tienda de celulares con los mejores precios y modelos del mercado.">
+    <meta name="keywords" content="celulares, smartphones, tienda, MegaCel, telefonos, accesorios">
+    <meta name="author" content="MegaCel">
+    <title>MegaCel - Tienda de Celulares</title>
+
+    <!-- Fuente personalizada (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/ventanas.css">
+    <link rel="stylesheet" href="css/validacion.css">
+    <!-- Iconos de redes sociales con Font Awesome, según el material de clase -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="barra-promo">
+            <p>🚚 Envío gratis en compras mayores a S/ 700 &nbsp;·&nbsp; Recojo en tienda el mismo día</p>
+        </div>
+        <div class="contenedor-header">
+            <h1 class="logo"><a href="index.html">Mega<span class="logo-acento">Cel</span></a></h1>
+
+            <nav>
+                <button class="nav-boton" onclick="accion()">☰ Menú</button>
+                <ul class="menu">
+                    <li class="nav-enlace desaparece"><a href="index.html">Inicio</a></li>
+                    <li class="nav-enlace desaparece"><a href="productos.html">Productos</a></li>
+                    <li class="nav-enlace desaparece"><a href="productos.html#accesorios">Accesorios</a></li>
+                    <li class="nav-enlace desaparece"><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="hero">
+            <div class="hero-contenido">
+                <span class="hero-etiqueta">TECNOLOGÍA PARA TODOS LOS DÍAS</span>
+                <h2>Tu próximo iPhone<br>está aquí.</h2>
+                <p>Encuentra tu modelo ideal en MegaCel. Equipos seleccionados, garantía y atención cercana.</p>
+                <div class="hero-acciones">
+                    <a href="productos.html" class="boton">Explorar catálogo <span aria-hidden="true">→</span></a>
+                    <a href="productos.html#accesorios" class="hero-enlace">Ver accesorios</a>
+                    <button type="button" class="hero-cupon" onclick="mostrarPopup()">🎁 Cupón 5% Dscto.</button>
+                </div>
+                <div class="hero-beneficios">
+                    <span>✓ Garantía de 12 meses</span>
+                    <span>✓ Envíos a todo el país</span>
+                </div>
+            </div>
+            <div class="hero-visual" aria-label="Selección de iPhones MegaCel">
+                <div class="hero-carrusel">
+                    <img src="imagenes/portada.jpg" alt="iPhone destacado de MegaCel">
+                    <img src="imagenes/iPhone-18-Pro-y-iPhone-18-Pro-Max.webp" alt="Modelos iPhone Pro">
+                    <img src="imagenes/images.jpg" alt="iPhone y accesorios">
+                    <img src="imagenes/iPhone-17-Colors.avif" alt="Colores de iPhone 17">
+                </div>
+                <div class="hero-sello"><span>✨</span><strong>Encuentra<br>tu favorito</strong></div>
+            </div>
+        </section>
+
+        <section class="home-confianza" aria-label="Ventajas de MegaCel">
+            <article><span aria-hidden="true">🛡️</span><div><strong>12 meses</strong><small>de garantía</small></div></article>
+            <article><span aria-hidden="true">🚚</span><div><strong>Envíos</strong><small>a todo el país</small></div></article>
+            <article><span aria-hidden="true">🏬</span><div><strong>Recojo en tienda</strong><small>el mismo día</small></div></article>
+            <article><span aria-hidden="true">💬</span><div><strong>Atención cercana</strong><small>te ayudamos a elegir</small></div></article>
+        </section>
+
+        <section class="catalogo" id="catalogo">
+            <h2>Catálogo destacado</h2>
+
+            <div class="catalogo-grid">
+
+                <article class="tarjeta">
+                    <span class="tarjeta-icono">⭐</span>
+                    <img src="imagenes/iphone15.png" alt="iPhone 15">
+                    <h3>iPhone 15</h3>
+                    <p class="tarjeta-precio">S/ 3,999</p>
+                    <a href="detalle.html?modelo=iphone-15" class="boton boton-secundario">Ver detalles</a>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="tarjeta-icono">🏆</span>
+                    <img src="imagenes/iphone15pro.webp" alt="iPhone 15 Pro">
+                    <h3>iPhone 15 Pro</h3>
+                    <p class="tarjeta-precio">S/ 5,499</p>
+                    <a href="detalle.html?modelo=iphone-15-pro" class="boton boton-secundario">Ver detalles</a>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="tarjeta-icono">💸</span>
+                    <img src="imagenes/iphone14.png" alt="iPhone 14">
+                    <h3>iPhone 14</h3>
+                    <p class="tarjeta-precio">S/ 3,299</p>
+                    <a href="detalle.html?modelo=iphone-14" class="boton boton-secundario">Ver detalles</a>
+                </article>
+
+            </div>
+
+            <!-- Tabla comparativa -->
+            <div class="tabla-responsive">
+                <table class="tabla-comparativa">
+                    <caption>Comparativa rápida de modelos</caption>
+                    <thead>
+                        <tr>
+                            <th>Modelo</th>
+                            <th>Pantalla</th>
+                            <th>Chip</th>
+                            <th>Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>iPhone 14</td>
+                            <td>6.1"</td>
+                            <td>A15 Bionic</td>
+                            <td>S/ 3,299</td>
+                        </tr>
+                        <tr>
+                            <td>iPhone 15</td>
+                            <td>6.1"</td>
+                            <td>A16 Bionic</td>
+                            <td>S/ 3,999</td>
+                        </tr>
+                        <tr>
+                            <td>iPhone 15 Pro</td>
+                            <td>6.1" ProMotion</td>
+                            <td>A17 Pro</td>
+                            <td>S/ 5,499</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="beneficios">
+            <h2>¿Por qué comprar en MegaCel?</h2>
+            <p class="beneficios-intro">Una experiencia sencilla desde que eliges tu modelo hasta que lo recibes.</p>
+            <div class="beneficios-grid">
+                <article class="beneficio-card"><span aria-hidden="true">🛡️</span><h3>Compra con confianza</h3><p>Todos nuestros equipos cuentan con garantía de 12 meses.</p></article>
+                <article class="beneficio-card"><span aria-hidden="true">📱</span><h3>Elige a tu ritmo</h3><p>Compara seis modelos y encuentra el que mejor va contigo.</p></article>
+                <article class="beneficio-card"><span aria-hidden="true">✉️</span><h3>Estamos para ayudarte</h3><p>Escríbenos y te orientamos con tu consulta.</p></article>
+                <article class="beneficio-card"><span aria-hidden="true">🚚</span><h3>Recíbelo como prefieras</h3><p>Envíos a todo el país y recojo en tienda el mismo día.</p></article>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="promo-accesorios">
+            <div class="promo-accesorios-iconos" aria-hidden="true"><span>🎧</span><span>🔌</span><span>🔋</span></div>
+            <div class="promo-accesorios-texto">
+                <span class="hero-etiqueta">COMPLETA TU EQUIPO</span>
+                <h2>Los accesorios que necesitas, en un solo lugar.</h2>
+                <p>Encuentra audífonos, cargadores y cables para acompañar tu iPhone.</p>
+            </div>
+            <a href="productos.html#accesorios" class="boton">Ver accesorios <span aria-hidden="true">→</span></a>
+        </section>
+
+        <hr>
+
+        <section class="contacto" id="contacto">
+            <h2>Escríbenos</h2>
+            <p>¿Tienes dudas sobre algún equipo? Completa el formulario y te contactamos a la brevedad.</p>
+
+            <form class="formulario-contacto" id="registroForm" action="#" method="post" novalidate>
+
+                <label for="nombre"><span class="icono">👤</span> Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre (mín. 3 caracteres)" required>
+                <span class="error" id="nombreError"></span>
+
+                <label for="email"><span class="icono">✉️</span> Correo electrónico</label>
+                <input type="email" id="email" name="correo" placeholder="ejemplo@correo.com" required>
+                <span class="error" id="emailError"></span>
+
+                <label for="telefono"><span class="icono">📞</span> Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+51 900 000 000">
+
+                <label for="modelo"><span class="icono">📱</span> Modelo de interés</label>
+                <select id="modelo" name="modelo">
+                    <option value="13">iPhone 13</option>
+                    <option value="se">iPhone SE (3ra generación)</option>
+                    <option value="14">iPhone 14</option>
+                    <option value="15">iPhone 15</option>
+                    <option value="15pro">iPhone 15 Pro</option>
+                    <option value="17">iPhone 17</option>
+                </select>
+
+                <label for="comentario"><span class="icono">💬</span> Mensaje</label>
+                <textarea id="comentario" name="mensaje" placeholder="Cuéntanos qué necesitas..."></textarea>
+
+                <button type="submit" class="boton">Enviar mensaje</button>
+            </form>
+            <div id="mensaje" class="success"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="redes-sociales">
+            <p>Síguenos y contáctanos en nuestras redes sociales</p>
+            <div class="redes-iconos">
+                <a href="https://www.instagram.com/#" class="red-social instagram" target="_blank"
+                    rel="noopener noreferrer" aria-label="Instagram de MegaCel" title="Instagram">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.facebook.com/" class="red-social facebook" target="_blank"
+                    rel="noopener noreferrer" aria-label="Facebook de MegaCel" title="Facebook">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+                <a href="https://wa.me/51919641510" class="red-social whatsapp" target="_blank"
+                    rel="noopener noreferrer" aria-label="Contactar a MegaCel por WhatsApp"
+                    title="WhatsApp: +51 919 641 510">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                </a>
+            </div>
+            <p class="redes-telefono">WhatsApp: +51 919 641 510</p>
+        </div>
+
+        <div class="footer-col">
+            <p><span class="icono">🏠</span> Av. Progreso 178 ATE, Lima - Perú</p>
+        </div>
+        <div class="footer-col">
+            <p><span class="icono">✉️</span> <a href="mailto:contacto@megacel.com">contacto@megacel.com</a></p>
+        </div>
+        <div class="footer-col">
+            <p>&copy; 2026 MegaCel. Todos los derechos reservados.</p>
+        </div>
+
+    </footer>
+
+    <!-- Fondo opaco detrás de la ventana emergente -->
+    <div class="overlay" id="overlay" onclick="cerrarPopup()"></div>
+    <!-- Contenedor de la ventana emergente -->
+    <div class="popup" id="popup">
+        <button class="popup-cerrar-x" onclick="cerrarPopup()" aria-label="Cerrar">&times;</button>
+        <span class="popup-etiqueta">🎉 BIENVENIDO A MEGACEL</span>
+        <h2>¡Obtén 5% de Descuento!</h2>
+        <p class="popup-destacado">5% OFF</p>
+        <p>Por tu <strong>primera compra</strong> en cualquier iPhone de nuestro catálogo web.</p>
+        <div class="popup-cupon">
+            <span>Usa el código:</span>
+            <strong>PRIMERA5</strong>
+        </div>
+        <div class="popup-botones">
+            <a href="productos.html" class="boton popup-btn-principal">Aprovechar oferta</a>
+            <button onclick="cerrarPopup()" class="popup-btn-cerrar">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="js/form.js"></script>
+    <script src="js/popup.js"></script>
+    <script src="js/registro.js"></script>
+
+</body>
+
+</html>

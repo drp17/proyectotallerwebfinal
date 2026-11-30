@@ -1,0 +1,15 @@
+.error {
+    color: #d93025;
+    font-size: 0.88em;
+    font-weight: 600;
+    margin-top: 4px;
+    display: block;
+}
+
+.success {
+    color: #188038;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 18px;
+}
+

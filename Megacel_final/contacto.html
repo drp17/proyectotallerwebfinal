@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MegaCel, tienda de celulares con los mejores precios y modelos del mercado.">
+    <meta name="keywords" content="celulares, smartphones, tienda, MegaCel, telefonos, accesorios">
+    <meta name="author" content="MegaCel">
+    <title>MegaCel - Contacto</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/validacion.css">
+    <!-- Iconos de redes sociales con Font Awesome, según el material de clase -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="barra-promo">
+            <p>🚚 Envío gratis en compras mayores a S/ 700 &nbsp;·&nbsp; Recojo en tienda el mismo día</p>
+        </div>
+        <div class="contenedor-header">
+            <h1 class="logo"><a href="index.html">Mega<span class="logo-acento">Cel</span></a></h1>
+            <nav>
+                <button class="nav-boton" onclick="accion()">☰ Menú</button>
+                <ul class="menu">
+                    <li class="nav-enlace desaparece"><a href="index.html">Inicio</a></li>
+                    <li class="nav-enlace desaparece"><a href="productos.html">Productos</a></li>
+                    <li class="nav-enlace desaparece"><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contacto" id="contacto">
+            <h2>Escríbenos</h2>
+            <p>¿Tienes dudas sobre algún equipo? Completa el formulario y te contactamos a la brevedad.</p>
+
+            <form class="formulario-contacto" id="registroForm" action="#" method="post" novalidate>
+
+                <label for="nombre"><span class="icono">👤</span> Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre (mín. 3 caracteres)" required>
+                <span class="error" id="nombreError"></span>
+
+                <label for="email"><span class="icono">✉️</span> Correo electrónico</label>
+                <input type="email" id="email" name="correo" placeholder="ejemplo@correo.com" required>
+                <span class="error" id="emailError"></span>
+
+                <label for="telefono"><span class="icono">📞</span> Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+51 900 000 000">
+
+                <label for="modelo"><span class="icono">📱</span> Modelo de interés</label>
+                <select id="modelo" name="modelo">
+                    <option value="13">iPhone 13</option>
+                    <option value="se">iPhone SE (3ra generación)</option>
+                    <option value="14">iPhone 14</option>
+                    <option value="15">iPhone 15</option>
+                    <option value="15pro">iPhone 15 Pro</option>
+                    <option value="17">iPhone 17</option>
+                </select>
+
+                <label for="comentario"><span class="icono">💬</span> Mensaje</label>
+                <textarea id="comentario" name="mensaje" placeholder="Cuéntanos qué necesitas..."></textarea>
+
+                <button type="submit" class="boton">Enviar mensaje</button>
+            </form>
+            <div id="mensaje" class="success"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="redes-sociales">
+            <p>Síguenos y contáctanos en nuestras redes sociales</p>
+            <div class="redes-iconos">
+                <a href="https://www.instagram.com/#" class="red-social instagram" target="_blank"
+                    rel="noopener noreferrer" aria-label="Instagram de MegaCel" title="Instagram">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.facebook.com/" class="red-social facebook" target="_blank"
+                    rel="noopener noreferrer" aria-label="Facebook de MegaCel" title="Facebook">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+                <a href="https://wa.me/51919641510" class="red-social whatsapp" target="_blank"
+                    rel="noopener noreferrer" aria-label="Contactar a MegaCel por WhatsApp"
+                    title="WhatsApp: +51 919 641 510">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                </a>
+            </div>
+            <p class="redes-telefono">WhatsApp: +51 919 641 510</p>
+        </div>
+
+        <div class="footer-col">
+            <p><span class="icono">🏠</span> Av. Progreso 178 ATE, Lima - Perú</p>
+        </div>
+        <div class="footer-col">
+            <p><span class="icono">✉️</span> <a href="mailto:contacto@megacel.com">contacto@megacel.com</a></p>
+        </div>
+        <div class="footer-col">
+            <p>&copy; 2026 MegaCel. Todos los derechos reservados.</p>
+        </div>
+
+    </footer>
+
+    <script src="js/form.js"></script>
+    <script src="js/registro.js"></script>
+
+</body>
+
+</html>
