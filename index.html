@@ -25,8 +25,7 @@
 
     <header>
         <div class="barra-promo">
-            <p>🎄 Navidad MegaCel: 10% de dcto. con el código <strong>NAVIDAD10</strong> &nbsp;·&nbsp; Faltan <strong
-                    id="cuentaRegresiva">--</strong> &nbsp;·&nbsp; 🚚 Envío gratis desde S/ 700</p>
+            <p>🎄 Navidad MegaCel: 10% de dcto. con el código <strong>NAVIDAD10</strong> &nbsp;·&nbsp; Faltan <strong id="cuentaRegresiva">--</strong> &nbsp;·&nbsp; 🚚 Envío gratis desde S/ 700</p>
         </div>
         <div class="contenedor-header">
             <h1 class="logo"><a href="index.html">Mega<span class="logo-acento">Cel</span></a></h1>
@@ -40,6 +39,9 @@
                     <li class="nav-enlace desaparece"><a href="contacto.html">Contacto</a></li>
                 </ul>
             </nav>
+            <button type="button" class="cart-toggle" id="cartToggle" aria-expanded="false" aria-controls="cartPanel">
+                <span aria-hidden="true">🛒</span> Carrito <span class="cart-badge" id="cartBadge" aria-live="polite">0</span>
+            </button>
         </div>
     </header>
 
@@ -73,18 +75,10 @@
         </section>
 
         <section class="home-confianza" aria-label="Ventajas de MegaCel">
-            <article><span aria-hidden="true">🛡️</span>
-                <div><strong>12 meses</strong><small>de garantía</small></div>
-            </article>
-            <article><span aria-hidden="true">🚚</span>
-                <div><strong>Envíos</strong><small>a todo el país</small></div>
-            </article>
-            <article><span aria-hidden="true">🏬</span>
-                <div><strong>Recojo en tienda</strong><small>el mismo día</small></div>
-            </article>
-            <article><span aria-hidden="true">💬</span>
-                <div><strong>Atención cercana</strong><small>te ayudamos a elegir</small></div>
-            </article>
+            <article><span aria-hidden="true">🛡️</span><div><strong>12 meses</strong><small>de garantía</small></div></article>
+            <article><span aria-hidden="true">🚚</span><div><strong>Envíos</strong><small>a todo el país</small></div></article>
+            <article><span aria-hidden="true">🏬</span><div><strong>Recojo en tienda</strong><small>el mismo día</small></div></article>
+            <article><span aria-hidden="true">💬</span><div><strong>Atención cercana</strong><small>te ayudamos a elegir</small></div></article>
         </section>
 
         <section class="catalogo" id="catalogo">
@@ -160,22 +154,10 @@
             <h2>¿Por qué comprar en MegaCel?</h2>
             <p class="beneficios-intro">Una experiencia sencilla desde que eliges tu modelo hasta que lo recibes.</p>
             <div class="beneficios-grid">
-                <article class="beneficio-card"><span aria-hidden="true">🛡️</span>
-                    <h3>Compra con confianza</h3>
-                    <p>Todos nuestros equipos cuentan con garantía de 12 meses.</p>
-                </article>
-                <article class="beneficio-card"><span aria-hidden="true">📱</span>
-                    <h3>Elige a tu ritmo</h3>
-                    <p>Compara seis modelos y encuentra el que mejor va contigo.</p>
-                </article>
-                <article class="beneficio-card"><span aria-hidden="true">✉️</span>
-                    <h3>Estamos para ayudarte</h3>
-                    <p>Escríbenos y te orientamos con tu consulta.</p>
-                </article>
-                <article class="beneficio-card"><span aria-hidden="true">🚚</span>
-                    <h3>Recíbelo como prefieras</h3>
-                    <p>Envíos a todo el país y recojo en tienda el mismo día.</p>
-                </article>
+                <article class="beneficio-card"><span aria-hidden="true">🛡️</span><h3>Compra con confianza</h3><p>Todos nuestros equipos cuentan con garantía de 12 meses.</p></article>
+                <article class="beneficio-card"><span aria-hidden="true">📱</span><h3>Elige a tu ritmo</h3><p>Compara seis modelos y encuentra el que mejor va contigo.</p></article>
+                <article class="beneficio-card"><span aria-hidden="true">✉️</span><h3>Estamos para ayudarte</h3><p>Escríbenos y te orientamos con tu consulta.</p></article>
+                <article class="beneficio-card"><span aria-hidden="true">🚚</span><h3>Recíbelo como prefieras</h3><p>Envíos a todo el país y recojo en tienda el mismo día.</p></article>
             </div>
         </section>
 
@@ -189,36 +171,25 @@
             </div>
             <div class="novedades-grid">
                 <article class="novedad-card novedad-pro">
-                    <div class="novedad-visual">
-                        <img src="imagenes/iphone18pro.png" alt="iPhone 18 Pro">
-                        <i>18 PRO</i>
-                    </div>
+                    <div class="novedad-visual" aria-hidden="true"><span>📷</span><i>18 PRO</i></div>
                     <div class="novedad-contenido">
                         <span class="novedad-fecha">ANUNCIADO EN SEPTIEMBRE DE 2026</span>
                         <h3>iPhone 18 Pro</h3>
                         <p>Cámara principal Fusion de 48 MP con apertura variable y chip A20 Pro.</p>
-                        <a href="https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
-                            target="_blank" rel="noopener noreferrer">Leer el anuncio de Apple <span
-                                aria-hidden="true">↗</span></a>
+                        <a href="https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/" target="_blank" rel="noopener noreferrer">Leer el anuncio de Apple <span aria-hidden="true">↗</span></a>
                     </div>
                 </article>
                 <article class="novedad-card novedad-duo">
-                    <div class="novedad-visual">
-                        <img src="imagenes/iphoneduo.png" alt="iPhone Duo plegable">
-                        <i>DUO</i>
-                    </div>
+                    <div class="novedad-visual" aria-hidden="true"><span>▱</span><i>DUO</i></div>
                     <div class="novedad-contenido">
-                        <div class="novedad-contenido">
-                            <span class="novedad-fecha">ANUNCIADO EN SEPTIEMBRE DE 2026</span>
-                            <h3>iPhone Duo</h3>
-                            <p>El primer iPhone plegable de Apple, con pantalla interior de 7,6 pulgadas.</p>
-                            <a href="https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/" target="_blank"
-                                rel="noopener noreferrer">Leer el anuncio de Apple <span aria-hidden="true">↗</span></a>
-                        </div>
+                        <span class="novedad-fecha">ANUNCIADO EN SEPTIEMBRE DE 2026</span>
+                        <h3>iPhone Duo</h3>
+                        <p>El primer iPhone plegable de Apple, con pantalla interior de 7,6 pulgadas.</p>
+                        <a href="https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/" target="_blank" rel="noopener noreferrer">Leer el anuncio de Apple <span aria-hidden="true">↗</span></a>
+                    </div>
                 </article>
             </div>
-            <p class="novedades-nota">Novedades informativas de Apple; la disponibilidad de estos modelos en MegaCel
-                puede variar.</p>
+            <p class="novedades-nota">Novedades informativas de Apple; la disponibilidad de estos modelos en MegaCel puede variar.</p>
         </section>
 
         <hr>
@@ -242,8 +213,7 @@
             <form class="formulario-contacto" id="registroForm" action="#" method="post" novalidate>
 
                 <label for="nombre"><span class="icono">👤</span> Nombre completo</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre (mín. 3 caracteres)"
-                    required>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre (mín. 3 caracteres)" required>
                 <span class="error" id="nombreError"></span>
 
                 <label for="email"><span class="icono">✉️</span> Correo electrónico</label>
@@ -272,6 +242,21 @@
         </section>
 
     </main>
+
+    <button type="button" class="cart-overlay" id="cartOverlay" aria-label="Cerrar carrito" tabindex="-1"></button>
+    <aside class="carrito-seccion" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="titulo-carrito" aria-hidden="true" inert>
+        <div class="cart-panel-cabecera">
+            <div><h2 id="titulo-carrito">Tu carrito</h2><p>Revisa los productos que agregaste.</p></div>
+            <button type="button" class="cart-close" id="cartClose" aria-label="Cerrar carrito">×</button>
+        </div>
+        <div id="cartContent" aria-live="polite"></div>
+        <p class="carrito-total">Total: <strong id="cartTotal">S/ 0.00</strong></p>
+        <div class="acciones-carrito">
+            <button type="button" class="boton boton-secundario" id="clearCart">Vaciar carrito</button>
+            <button type="button" class="boton" id="checkoutCart">Finalizar compra</button>
+        </div>
+        <p class="aviso-carrito">Carrito de demostración: no se realizan pagos ni se envían pedidos.</p>
+    </aside>
 
     <footer>
         <div class="redes-sociales">
@@ -328,6 +313,8 @@
     <script src="js/form.js"></script>
     <script src="js/popup.js"></script>
     <script src="js/registro.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
     <script src="js/navidad.js"></script>
 
 </body>

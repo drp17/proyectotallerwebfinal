@@ -11,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/buscador.css">
     <link rel="stylesheet" href="css/navidad.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
@@ -30,6 +31,9 @@
                     <li class="nav-enlace desaparece"><a href="contacto.html">Contacto</a></li>
                 </ul>
             </nav>
+            <button type="button" class="cart-toggle" id="cartToggle" aria-expanded="false" aria-controls="cartPanel">
+                <span aria-hidden="true">🛒</span> Carrito <span class="cart-badge" id="cartBadge" aria-live="polite">0</span>
+            </button>
         </div>
     </header>
 
@@ -37,6 +41,21 @@
         <p class="migaja"><a href="productos.html">← Volver al catálogo</a></p>
         <section class="producto-detalle" id="detalleProducto" aria-live="polite"></section>
     </main>
+
+    <button type="button" class="cart-overlay" id="cartOverlay" aria-label="Cerrar carrito" tabindex="-1"></button>
+    <aside class="carrito-seccion" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="titulo-carrito" aria-hidden="true" inert>
+        <div class="cart-panel-cabecera">
+            <div><h2 id="titulo-carrito">Tu carrito</h2><p>Revisa los productos que agregaste.</p></div>
+            <button type="button" class="cart-close" id="cartClose" aria-label="Cerrar carrito">×</button>
+        </div>
+        <div id="cartContent" aria-live="polite"></div>
+        <p class="carrito-total">Total: <strong id="cartTotal">S/ 0.00</strong></p>
+        <div class="acciones-carrito">
+            <button type="button" class="boton boton-secundario" id="clearCart">Vaciar carrito</button>
+            <button type="button" class="boton" id="checkoutCart">Finalizar compra</button>
+        </div>
+        <p class="aviso-carrito">Carrito de demostración: no se realizan pagos ni se envían pedidos.</p>
+    </aside>
 
     <footer>
         <div class="redes-sociales">
@@ -68,6 +87,7 @@
     <script src="js/form.js"></script>
     <script src="js/productos.js"></script>
     <script src="js/detalle.js"></script>
+    <script src="js/tienda.js"></script>
     <script src="js/navidad.js"></script>
 </body>
 

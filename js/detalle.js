@@ -31,7 +31,10 @@ if (!producto) {
                 <span class="etiqueta-descuento">🎄 -10% con NAVIDAD10</span>
                 <p class="cuotas-info">💳 6 cuotas de ${formatoPrecio(producto, Math.round(precioConDescuento(producto) / 6))} sin intereses</p>
                 <p>${producto.descripcion}</p>
-                <a href="contacto.html" class="boton">Consultar</a>
+                <div class="acciones-detalle">
+                    <button type="button" class="boton agregar-carrito" data-producto-id="${producto.id}">Agregar al carrito</button>
+                    <a href="contacto.html" class="boton boton-secundario">Consultar</a>
+                </div>
             </div>
         </div>
         <div class="tabla-responsive">
